@@ -9,22 +9,22 @@
     <Header>
         <H1>SHOJA Film Festival</H1>
         <p><b><u>A Cinematic Escape in the Meadows</u></b></p>
-        <nav> <a href="#about">About the Festival </a>| <a href="#featured-film">Featured Films</a> | <a href="#schedule">Screening Schedule</a> | <a href="#">Register</a> </nav>
+        <nav> <a href="#about">About the Festival </a>| <a href="#featured-film">Featured Films</a> | <a href="#schedule">Screening Schedule</a> | <a href="#register">Register</a> </nav>
     </Header>
     <main>
         <section id="about">
 
             <h2>About the Festival</h2>
 
-            <p>Set amidst the picturesque Himalayan village of Shoja in the Kullu district of Himachal Pradesh, the Shoja Film Festival will take place from <b>5th to 8th January 2027.</b>
+            <p>The Shoja Film Festival is a one-day celebration of cinema, taking place on 5 January 2027 in the picturesque Himalayan village of Shoja, Himachal Pradesh.
 
-            Over four days, the festival brings together cinema enthusiasts to celebrate the art of filmmaking through <b>24</b> carefully curated films across two screening venues — <i>The Meadow</i> and <i>The Pines</i>.
+            Set amidst towering pine forests and serene mountain landscapes, the festival brings together a curated selection of films across two distinct screening venues — the Meadow Screen and the Pinewood Screen.
 
-            From timeless classics and international cinema to independent films and midnight horror screenings, Shoja offers a distinctive cinematic experience surrounded by snow-capped mountains, pine forests and open meadows.</p>
+            From evening screenings to midnight cinema and bonfire conversations, Shoja offers an intimate cinematic escape where storytelling meets the mountains.</p>
 
             <p><b>Location: </b> Shoja, Kullu, Himachal Pradesh, India</p>
 
-            <p><b>Dates: </b> 5–8 January 2027</p>
+            <p><b>Dates: </b> 5 January 2027</p>
 
             <p><b>An Escape into the Cinematic Meadows.</b></p>
         </section>
@@ -129,9 +129,70 @@
                         <td>Meadow Screen</td>
                     </tr>
                 </tbody>
+
             </table>
 
         </section>
+        <fieldset id="register">
+            <form action="">
+                <h3>Registration Form</h3>
+                <label for="name">Enter your full name: </label>
+                <input type="text" id="name" name="name" required>
+                <br>
+
+                <label for="email">Enter your Email address: </label>
+                <input type="email" id="email" name="email" required>
+                <br>
+
+                <label for="age">Enter your age:</label>
+                <input type="number" id="age" name="age" required>
+                <br>
+
+                <label for="pass-type">Which pass you want to buy</label>
+                <fieldset id="pass-type" >
+                    <input type="radio" name="pass-type" value="One screening only" required>One screening Pass
+                    <input type="radio" name="pass-type" value="Two screenings">Two screenings Pass
+                    <input type="radio" name="pass-type" value="Full Event pass">Full Event Pass
+                </fieldset>
+                <br>
+
+                <label for="seating-preference">Seating Prefernce: </label>
+                <fieldset id="seating-preference">
+                    <input type="radio" name="seating-preference" value="standard" required>Standard
+
+                    <input type="radio" name="seating-preference" value="premium">Premium
+                </fieldset>
+                
+
+                <fieldset>
+                    <legend>Which movies would you like to watch?</legend>
+
+                    <input type="checkbox" id="notebook" name="movies" value="notebook">
+                    <label for="notebook">The Notebook</label>
+                    <br>
+
+                    <input type="checkbox" id="dark-knight" name="movies" value="dark-knight">
+                    <label for="dark-knight">The Dark Knight</label>
+                    <br>
+
+                    <input type="checkbox" id="sholay" name="movies" value="sholay">
+                    <label for="sholay">Sholay</label>
+                    <br>
+
+                    <input type="checkbox" id="lotr" name="movies" value="lotr">
+                    <label for="lotr">The Lord of the Rings: The Fellowship of the Ring</label>
+                </fieldset>
+                <br> 
+
+                <input type="checkbox" id="terms" name="terms" value="Accepted" required>
+                <label for="terms">Agreement to terms and conditions</label>
+                <br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </fieldset>
+
 
     </main>
 </body>
