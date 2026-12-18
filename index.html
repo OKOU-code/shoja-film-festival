@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience the Shoja Film Festival on 5 January 2027 in Himachal Pradesh. A celebration of cinema with open-air screenings, timeless classics and midnight films.">    
     <title>SHOJA</title>
 </head>
 <body>
@@ -34,7 +35,7 @@
         <section id="festival-experiences">
 
             <h2>Festival Experiences</h2>
-            <p>Four days of cinema, storytelling and shared experiences. Explore a carefully curated programme of film screenings, independent cinema and gatherings that celebrate the art of filmmaking.</p>
+            <p>one exquisite day of cinema, storytelling and shared experiences. Explore a carefully curated programme of film screenings, independent cinema and gatherings that celebrate the art of filmmaking.</p>
 
             <article>
                 <h3>Open-Air Screenings</h3>
@@ -61,7 +62,7 @@
                 <h3>The Lord of the Rings: The Fellowship of the Ring</h3>
                 <p>Release Year : 2001</p>
                 <p>Genre : Fantasy</p>
-                <h4>Sypnosis</h4>
+                <h4>Synopsis</h4>
                 <p>A young hobbit, Frodo Baggins, embarks on a perilous journey with eight companions to destroy a powerful ring and save Middle-earth from darkness.</p>
                 <a href="https://www.imdb.com/title/tt0120737/ " target="_blank" rel="noopener noreferrer">View on IMDb</a>
             </article>
@@ -133,9 +134,9 @@
             </table>
 
         </section>
-        <fieldset id="register">
-            <form action="">
-                <h3>Registration Form</h3>
+        <section id="register">
+            <form >
+                <h2>Registration Form</h2>
                 <label for="name">Enter your full name: </label>
                 <input type="text" id="name" name="name" required>
                 <br>
@@ -145,22 +146,34 @@
                 <br>
 
                 <label for="age">Enter your age:</label>
-                <input type="number" id="age" name="age" required>
+                <input type="number" id="age" name="age" min="16" required>
                 <br>
 
-                <label for="pass-type">Which pass you want to buy</label>
+                
                 <fieldset id="pass-type" >
-                    <input type="radio" name="pass-type" value="One screening only" required>One screening Pass
-                    <input type="radio" name="pass-type" value="Two screenings">Two screenings Pass
-                    <input type="radio" name="pass-type" value="Full Event pass">Full Event Pass
+                    <legend>Which pass you want to buy? </legend>
+                    <input type="radio" name="pass-type" value="One screening only" id="one-screening" required>
+                    <label for="one-screening">One screening Pass</label>
+                    <br>
+
+                    <input type="radio" name="pass-type" value="Two screenings" id="two-screenings">
+                    <label for="two-screenings">Two screenings Pass</label>
+                    <br>
+
+                    <input type="radio" name="pass-type" value="Full Event pass" id="full-event">
+                    <label for="full-event">Full Event Pass</label>
+                    <br>
                 </fieldset>
                 <br>
 
-                <label for="seating-preference">Seating Prefernce: </label>
+                
                 <fieldset id="seating-preference">
-                    <input type="radio" name="seating-preference" value="standard" required>Standard
+                    <legend>Seating Preference</legend>
+                    <input type="radio" name="seating-preference" value="standard" id="standard" required>
+                    <label for="standard">Standard</label>
 
-                    <input type="radio" name="seating-preference" value="premium">Premium
+                    <input type="radio" name="seating-preference" value="premium" id="premium">
+                    <label for="premium">Premium</label>
                 </fieldset>
                 
 
@@ -191,7 +204,7 @@
                 <button type="submit">Submit</button>
 
             </form>
-        </fieldset>
+        </section>
     </main>
     <footer>
         <h3>Contact Us</h3>
